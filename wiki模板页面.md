@@ -13,8 +13,10 @@
 ## time start ##
 1980-01-01
 ## time end ##
-1980-01-01/undone
+1980-01-01/undone/cancel
 ## related links ##
 http://sample.com
+## contributer ##
+XXX(http://sample.com)
 ### extra content ###
 > extra content
