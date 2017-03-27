@@ -20,4 +20,4 @@
 > 
 
 ##### extra content #####
-> 
+> No.600 [BLUE DROP ～天使達の戯曲～](https://bgm.tv/subject/1273)
